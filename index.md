@@ -39,7 +39,7 @@ another person could continue it, hold it steady, or wind it down.
 | 17 | `skills/README.md` | what to do with each script: the instruction layer over the deterministic tools |
 | 18 | `skills/import-document/` | someone already has a document — how to take it in safely |
 | 19 | `docs/proposal.md` | the design contract (§1–§8): the research verdict, the deliberate absences, the document authority table, the deviations |
-| 20 | `roadmap/ROADMAP.md` + `roadmap/handoffs/` | what is done, what is next, what is untested — and one delivery log per batch |
+| 20 | `roadmap/ROADMAP.md` + `roadmap/followups/` | what is done, what is next, what is untested — and one delivery log per batch |
 | 21 | `charters/engagement.md` | how the agent pushes for a complete record — the gap register and the escalation ladder |
 | 22 | `skills/import-bundle/` + `skills/recover/` | the return trip (bundle → working instance) and the recovery flow (P5) |
 | 23 | `templates/procedures/` — domain-lockdown, email-master-key, backup-3-2-1, access-resilience, provider-successor-contacts, incident-first-24h | protecting the highest-consequence digital assets |

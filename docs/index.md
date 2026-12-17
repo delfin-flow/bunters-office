@@ -8,7 +8,7 @@
 | Who the assistant is when it loads this workspace | [`../charters/bunter.md`](../charters/bunter.md) |
 | How problems reach the maintainer, and what an issue may never contain | [`../charters/feedback.md`](../charters/feedback.md) |
 | What is done and what is next | [`../roadmap/ROADMAP.md`](../roadmap/ROADMAP.md) |
-| What was delivered in each batch, and what went wrong | [`../roadmap/handoffs/`](../roadmap/handoffs/) |
+| What was delivered in each batch, and what went wrong | [`../roadmap/followups/`](../roadmap/followups/) |
 | The project shape, the authority of each document, and the deviations from the convention | [`proposal.md`](proposal.md) §7–§8 |
 | How to cut a release — tag, notes, verification | [`RELEASING.md`](RELEASING.md) |
 | What a deployment looks like, and how to start | [`../README.md`](../README.md) |

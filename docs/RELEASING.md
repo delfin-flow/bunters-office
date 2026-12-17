@@ -25,7 +25,7 @@ roadmap asked for (S14); follow it instead of inventing a variant each time.
    scripts/bundle-import.sh ../bunters-office-package.zip     # with store/ removed: the return trip
    ```
    A green run on a machine that is not the author's is the only thing that counts as a test.
-3. **Commit** the work (one commit may carry several stories — `roadmap/handoffs/` groups them).
+3. **Commit** the work (one commit may carry several stories — `roadmap/followups/` groups them).
 4. **Tag it**, with the same theme the release notes will use:
    ```sh
    git tag -a vX.Y.Z -m "vX.Y.Z — <short theme>"
