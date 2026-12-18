@@ -232,13 +232,13 @@ deviations, since the stories in a batch were delivered together).
 
 | Log | Covers | Version |
 |---|---|---|
-| [`01-v0.1.0-scaffold-and-tools.md`](handoffs/01-v0.1.0-scaffold-and-tools.md) | S1, S2, S10 | v0.1.0 |
-| [`02-v0.1.0-identity-feedback-version.md`](handoffs/02-v0.1.0-identity-feedback-version.md) | S12, S13, S14, S15, S16 | v0.1.0 |
-| [`03-v0.2.0-pipelines-import-rotation-document.md`](handoffs/03-v0.2.0-pipelines-import-rotation-document.md) | S17 | v0.2.0 |
-| [`04-v0.3.0-self-contained-package.md`](handoffs/04-v0.3.0-self-contained-package.md) | S18 | v0.3.0 |
-| [`05-v0.4.x-zero-footprint.md`](handoffs/05-v0.4.x-zero-footprint.md) | S19 | v0.4.x |
-| [`06-v0.5.0-return-trip-gate-engagement-recovery.md`](handoffs/06-v0.5.0-return-trip-gate-engagement-recovery.md) | S21–S26 | v0.5.0 |
-| [`07-v0.5.1-access-resilience-infra-hardening.md`](handoffs/07-v0.5.1-access-resilience-infra-hardening.md) | S27 | v0.5.1 |
+| [`01-v0.1.0-scaffold-and-tools.md`](followups/01-v0.1.0-scaffold-and-tools.md) | S1, S2, S10 | v0.1.0 |
+| [`02-v0.1.0-identity-feedback-version.md`](followups/02-v0.1.0-identity-feedback-version.md) | S12, S13, S14, S15, S16 | v0.1.0 |
+| [`03-v0.2.0-pipelines-import-rotation-document.md`](followups/03-v0.2.0-pipelines-import-rotation-document.md) | S17 | v0.2.0 |
+| [`04-v0.3.0-self-contained-package.md`](followups/04-v0.3.0-self-contained-package.md) | S18 | v0.3.0 |
+| [`05-v0.4.x-zero-footprint.md`](followups/05-v0.4.x-zero-footprint.md) | S19 | v0.4.x |
+| [`06-v0.5.0-return-trip-gate-engagement-recovery.md`](followups/06-v0.5.0-return-trip-gate-engagement-recovery.md) | S21–S26 | v0.5.0 |
+| [`07-v0.5.1-access-resilience-infra-hardening.md`](followups/07-v0.5.1-access-resilience-infra-hardening.md) | S27 | v0.5.1 |
 
 Each log keeps the four sections the methodology asks for — Delivered, Decisions & deviations, Known issues,
 Hand-off to next story — and they are written at delivery time from what actually shipped, never reconstructed
